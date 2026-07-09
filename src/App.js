@@ -1,24 +1,42 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Products from "./pages/Products";
+import ProductDetails from "./pages/ProductDetails";
+import Cart from "./pages/Cart";
+import Contact from "./pages/Contact";
+
+import Rings from "./pages/Rings";
+import Necklaces from "./pages/Necklaces";
+import Bracelets from "./pages/Bracelets";
+import Earrings from "./pages/Earrings";
+
+
+function App(){
+  return(
+
+    <BrowserRouter>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/product/:id" element={<ProductDetails />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/rings" element={<Rings />} />
+        <Route path="/necklaces" element={<Necklaces />} />
+        <Route path="/bracelets" element={<Bracelets />} />
+        <Route path="/earrings" element={<Earrings />} />
+      </Routes>
+
+      <Footer />
+    </BrowserRouter>
   );
 }
 
