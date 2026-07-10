@@ -4,7 +4,7 @@
 
 .contact-banner{
     background:#111;
-    color:white;
+    color:rgb(69, 66, 66);
     text-align:center;
     padding:80px 20px;
 }
@@ -15,6 +15,7 @@
 }
 
 .contact-banner p{
+    color: antiquewhite;
     margin-top:15px;
     font-size:20px;
 }
@@ -27,7 +28,7 @@
 }
 
 .contact-info{
-    background:white;
+    background:rgb(28, 28, 28);
     padding:30px;
     border-radius:10px;
     box-shadow:0 5px 15px rgba(0,0,0,.1);
@@ -44,7 +45,7 @@
 }
 
 .contact-form{
-    background:white;
+    background:rgb(11, 11, 11);
     padding:30px;
     border-radius:10px;
     box-shadow:0 5px 15px rgba(0,0,0,.1);
