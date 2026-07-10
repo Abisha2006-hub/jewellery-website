@@ -1,9 +1,4 @@
-import products from "../data/products";
-import ProductCard from "../components/ProductCard";
-import ring from "../assets/images/ring.jpg";
-import necklace from "../assets/images/necklace.jpg";
-import earring from "../assets/images/earring.jpg";
-import bracelet from "../assets/images/bracelet.jpg";
+
 import React from "react";
 import { Link } from "react-router-dom";
 import featuredProducts from "../data/featuredProducts";
