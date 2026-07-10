@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import featuredProducts from "../data/featuredProducts";
 import "./../styles/Home.css";
 import WhatsAppButton from "../components/WhatsAppButton";
+
 function Home() {
   return (
     <div className="home">
@@ -190,7 +191,7 @@ function Home() {
 
           <div className="product-card">
             <img
-              src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400"
+              src="https://cdn.orra.co.in/media/catalog/product/cache/10238651d5f95594b9023f998383bb67/e/r/erg26k54_2_tbruvc5lylrqqokd.jpg"
               alt="Ring"
             />
             <h3>Diamond Ring</h3>
@@ -199,7 +200,7 @@ function Home() {
 
           <div className="product-card">
             <img
-              src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400"
+              src="https://rankajewellers.in/cdn/shop/files/Necklace_and_sets_mobile.webp?v=1690614553"
               alt="Necklace"
             />
             <h3>Gold Necklace</h3>
@@ -208,7 +209,7 @@ function Home() {
 
           <div className="product-card">
             <img
-              src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400"
+              src="https://cdn.orra.co.in/media/catalog/product/cache/10238651d5f95594b9023f998383bb67/e/e/eer26i69_2_jr1fduhctobdbxds.jpg"
               alt="Earrings"
             />
             <h3>Elegant Earrings</h3>
@@ -217,7 +218,7 @@ function Home() {
 
           <div className="product-card">
             <img
-              src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400"
+              src="https://img.tatacliq.com/images/i11/437Wx649H/MP000000018099817_437Wx649H_202306241237221.jpeg"
               alt="Bracelet"
             />
             <h3>Gold Bracelet</h3>
